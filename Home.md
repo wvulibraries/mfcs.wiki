@@ -1,5 +1,13 @@
 Welcome to the mfcs wiki!
 
-[[Terminology]]  
+[[Terminology]]
+
+[[Administration]]
+  [[Users]]
+  [[Permissions]]
+  [[Projects]]
+  [[Watermarks]]
+  
+
 [[Creating Forms]]  
 [[Entering Metadata]]  
