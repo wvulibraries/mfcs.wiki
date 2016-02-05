@@ -1,5 +1,7 @@
 Welcome to the mfcs wiki!
 
+[[Features]]
+
 [[Terminology]]
 
 [[Administration]]
