@@ -1,4 +1,3 @@
-[[Diagrams]]
 
 1. Digital Asset Management
  * Transformation and conversion of digital assets for export and display on the web
