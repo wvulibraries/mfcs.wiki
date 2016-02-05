@@ -8,12 +8,15 @@ Welcome to the mfcs wiki!
 
 [[Administration]]
   * [[Users]]
-  * [[Permissions]]
+  * [[System Permissions]]
   * [[Projects]]
   * [[Watermarks]]
   * [[Metadata Schemas]]
 
-[[Creating Forms]]  
+[[Creating Forms]]
+  * [[Form Permissions]]
+  * [[Form Navigation]]
+  * [[Form Projects]]
 
 [[Entering Metadata]]  
 
