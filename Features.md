@@ -39,3 +39,8 @@
 1. Shelf list (list all objects entered into a form and thumbnail view)
 1. Copy created forms to use a starting point for new forms. 
 1. Search subject headings as you type to narrow down list. 
+1. Full System Logging. 
+  * Log all edits to objects in system
+  * Log all creates
+  * Log all views
+  * Log all page accesses. 
