@@ -14,7 +14,11 @@ Welcome to the mfcs wiki!
   * [[Metadata Schemas]]
 
 [[Creating Forms]]  
+
 [[Entering Metadata]]  
+
 [[Dashboard]]
+
 [[Statistics]]
+
 [[Exporting]]
