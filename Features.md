@@ -29,3 +29,11 @@
 1. "Projects" to group multiple types of digital assets into a single "project" 
 1. Statistics
 1. Exporting to any format (json, csv, xml, etc ...)
+1. Revision control of Metadata and digital assets. 
+  * Both metadata and digital assets can be rolled back to any previous revision in the history. 
+1. Dashboard listing important system information (easily customizable). 
+1. Customizable object listing tables (Display the Forms fields that are important for that form)
+1. Object locking, to prevent multiple users from editing the same object at the same time. 
+1. Shelf list (list all objects entered into a form and thumbnail view)
+1. Copy created forms to use a starting point for new forms. 
+1. Search subject headings as you type to narrow down list. 
