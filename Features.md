@@ -1,0 +1,31 @@
+[[Diagrams]]
+
+1. Digital Asset Management
+ * Transformation and conversion of digital assets for export and display on the web
+  * Convert Images to different format (any supported by ImageMagick)
+  * Apply Watermarks
+  * Apply Borders
+  * Convert to PDF (Plain or with OCR embedded)
+    * Optionally combine multiple PDF conversions into single document, generate Thumbnail from first page
+  * OCR to ascii text
+  * Convert/Resample Audio and/or Video
+   * Generate thumbnail from frame in video
+1. Manage metadata for forms
+1. Control vocabulary for subject headings
+1. Use any metadata schema for digital assets, or mix and match schemas for a specific item
+1. Drag and drop metadata form creation
+  * Apply CSS Classes, IDs, Local styles to form elements.
+  * Default values (with variables for dates, usernames, etc ...)
+  * Basic validation via preconfigured options. 
+  * Complex validation via regular expressions
+1. Define 0 or more schema's to metadata fields. Exporting can then use these to determines predicates for triple stores or only export fields marks as a specific type.
+1. View and Edit permissions per form. 
+1. Edit History for individual items
+1. Virus checking using ClamAV
+1. Fixity Checking at system defined intervals (via cron)
+1. Notification of problems
+1. Searching for items. 
+1. Customizable Navigation for forms
+1. "Projects" to group multiple types of digital assets into a single "project" 
+1. Statistics
+1. Exporting to any format (json, csv, xml, etc ...)
