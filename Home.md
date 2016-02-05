@@ -11,7 +11,10 @@ Welcome to the mfcs wiki!
   * [[Permissions]]
   * [[Projects]]
   * [[Watermarks]]
-  
+  * [[Metadata Schemas]]
 
 [[Creating Forms]]  
 [[Entering Metadata]]  
+[[Dashboard]]
+[[Statistics]]
+[[Exporting]]
