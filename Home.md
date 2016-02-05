@@ -2,6 +2,8 @@ Welcome to the mfcs wiki!
 
 [[Features]]
 
+[[Diagrams]]
+
 [[Terminology]]
 
 [[Administration]]
