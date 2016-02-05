@@ -10,6 +10,8 @@
   * OCR to ascii text
   * Convert/Resample Audio and/or Video
    * Generate thumbnail from frame in video
+  * Define allowed file formats for particular forms
+  * System managed OR User managed Identifier field for a form. 
 1. Manage metadata for forms
 1. Control vocabulary for subject headings
 1. Use any metadata schema for digital assets, or mix and match schemas for a specific item
