@@ -6,6 +6,8 @@ Welcome to the mfcs wiki!
 
 [[Terminology]]
 
+[[Installation]]
+
 [[Administration]]
   * [[Users]]
   * [[System Permissions]]
