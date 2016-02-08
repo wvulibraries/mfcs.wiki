@@ -51,3 +51,4 @@
   * Log all page accesses. 
 1. Display complete permissions information for system (lists who has which access, as well as all active and inactive users).
 1. Display virus history in system. Displays date, form, object idno, and file on system where the virus was located. 
+1. Display file checksum (file fixity) history. 
