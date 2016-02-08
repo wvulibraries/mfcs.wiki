@@ -1,4 +1,4 @@
-Welcome to the mfcs wiki!
+Welcome to the mfcs wiki page!
 
 [[Features]]
 
