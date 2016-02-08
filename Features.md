@@ -37,6 +37,8 @@
   * current fixity status
   * total objects in system (subject headings and records)
   * File information (file types in use, total and per form)
+  * HDD information (archives usage, total space, free space)
+    * alerts for low HDD space. 
 1. Customizable object listing tables (Display the Forms fields that are important for that form)
 1. Object locking, to prevent multiple users from editing the same object at the same time. 
 1. Shelf list (list all objects entered into a form and thumbnail view)
