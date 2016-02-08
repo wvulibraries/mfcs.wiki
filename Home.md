@@ -1,4 +1,4 @@
-## Welcome to the Metadata Form Creation System(MFCS) wiki page!
+## Welcome to the mfcs wiki page!
 
 [[Features]]
 
