@@ -1,1 +1,1 @@
-Developed by [WVU Libraries](https://systems.lib.wvu.edu/software). Licensed under [WVU Open Source License](https://lib.wvu.edu/software/license).
+Developed by [WVU Libraries](https://systems.lib.wvu.edu/software). Licensed under [WVU Open Source License](https://github.com/wvulibraries/mfcs/blob/master/license.txt).
