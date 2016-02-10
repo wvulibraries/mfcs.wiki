@@ -6,4 +6,4 @@ Forms that are part of MFCS can be associated to the projects. The forms can be 
 
 * Edit projects: Projects information can be edited as needed. Edit the information in text boxed and click on update 
 
-* Delete projects: Using the edit form by selecting the delete checkbox and click on the update to delete the project
+* Delete projects: Using the edit form, click on the delete checkbox and click on the update to delete the project
