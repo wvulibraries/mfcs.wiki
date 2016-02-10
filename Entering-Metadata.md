@@ -7,3 +7,5 @@
 1. click submit.
 
 Checksums will be applied to the file. They will be verified at the next run of the verification cron job.
+
+[[Working with Obsolete Files]]
