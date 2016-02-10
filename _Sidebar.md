@@ -10,7 +10,6 @@
 
 ### Administration
   * [[Users]]
-  * [[System Permissions]]
   * [[Projects]]
   * [[Watermarks]]
   * [[Metadata Schemas]]
