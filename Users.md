@@ -1,11 +1,11 @@
 MFCS provides an easy-to-use interface to manage the users associated with the system. Administrator can:
 
 * Add the user by entering:
-    * Username
-    * First Name
-    * Last Name
-    * Student
-    * Status
+    * Username(text)
+    * First Name(text)
+    * Last Name(text)
+    * Student(boolean)
+    * Status(boolean)
 
 * Edit Users: Any information pertaining to the users can be edited and user permissions can be modified.
 
