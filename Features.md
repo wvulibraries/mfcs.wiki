@@ -54,3 +54,4 @@
 1. Display file checksum (file fixity) history. 
 1. Support for user provided checksums. 
 1. API to provide json output of metadata for automatic harvesting of data.  
+1. Manage and detect obsolete file formats. 
