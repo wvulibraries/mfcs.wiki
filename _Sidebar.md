@@ -8,7 +8,7 @@
 
 [[Installation]]
 
-[[Administration]]
+### Administration
   * [[Users]]
   * [[System Permissions]]
   * [[Projects]]
