@@ -11,6 +11,7 @@
 ### Administration
   * [[Users]]
   * [[Projects]]
+  * [[Obsolete File Types]]
   * [[Watermarks]]
   * [[Metadata Schemas]]
 
