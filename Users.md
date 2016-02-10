@@ -5,7 +5,7 @@ MFCS provides an easy-to-use interface to manage the users associated with the s
     * First Name(text)
     * Last Name(text)
     * Student(boolean)
-    * Status(boolean)
+    * Status(list)
 
 * Edit Users: Any information pertaining to the users can be edited and user permissions can be modified.
 
