@@ -53,3 +53,4 @@
 1. Display virus history in system. Displays date, form, object idno, and file on system where the virus was located. 
 1. Display file checksum (file fixity) history. 
 1. Support for user provided checksums. 
+1. API to provide json output of metadata for automatic harvesting of data.  
