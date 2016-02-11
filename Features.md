@@ -55,3 +55,8 @@
 1. Support for user provided checksums. 
 1. API to provide json output of metadata for automatic harvesting of data.  
 1. Manage and detect obsolete file formats. 
+1. Define contacts on a "per form" basis. By default contacts are notified on:
+  * checksum errors
+  * checksum recoveries
+  * Virus found
+  * missing archival file. 
