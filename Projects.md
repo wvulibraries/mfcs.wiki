@@ -1,4 +1,4 @@
-Forms that are part of MFCS can be associated to the projects. The forms can be linked to multiple projects. Upon selecting the projects on the upper right corner of the home page all the associated forms and objects are selected. Administrator can:
+Objects that are part of MFCS can be associated to the projects. The objects can belong to the multiple forms and pulled with an export script. Upon selecting the projects on the upper right corner of the home page all the associated forms and objects are selected. Administrator can:
 
 * Add projects by entering:
     * Project Name(text)
