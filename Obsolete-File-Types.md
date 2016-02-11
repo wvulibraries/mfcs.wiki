@@ -1,4 +1,4 @@
-MFCS allows the administrators to insert certain file extensions as obsolete file types. To learn more about obsolete file formats [click here](https://en.wikipedia.org/wiki/Digital_obsolescence). Administrator with MFCS can:
+MFCS allows the administrators to insert certain file extensions as obsolete file types. To learn more about obsolete file formats [click here](https://github.com/wvulibraries/mfcs/wiki/Working-with-Obsolete-Files). Administrator with MFCS can:
 
 * Add a file extension:
 
