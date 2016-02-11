@@ -9,18 +9,18 @@ An administrator can:
 
 * Add the Metadata standards:
 
-    * Click on the Metadata Schemas from the menu
-    * Enter the standard name(Text) and abbreviation(text)
-    * Click on Insert
+    1. Click on the Metadata Schemas from the menu
+    1. Enter the standard name(Text) and abbreviation(text)
+    1. Click on Insert
 
 * Edit the Metadata standards:
 
-    * Click on the Metadata Schemas from the menu
-    * Change the standard name(Text)/abbreviation(text)
-    * Click on Update
+    1. Click on the Metadata Schemas from the menu
+    1. Change the standard name(Text)/abbreviation(text)
+    1. Click on Update
 
 * Delete the Metadata standards:
 
-    * Click on the Metadata Schemas from the menu
-    * Click on the delete checkbox
-    * Click on Update
+    1. Click on the Metadata Schemas from the menu
+    1. Click on the delete checkbox
+    1. Click on Update
