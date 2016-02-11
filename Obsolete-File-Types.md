@@ -14,6 +14,6 @@ MFCS allows the administrators to insert certain file extensions as obsolete fil
 
 * Delete a file extension:
 
-    * click on the Obsolete Files in Menu
-    * click on the delete checkbox 
-    * click on the Update
+    1. click on the Obsolete Files in Menu
+    1. click on the delete checkbox 
+    1. click on the Update
