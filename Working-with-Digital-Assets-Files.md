@@ -20,5 +20,6 @@ The files are inserted into queues because processing large files "on the fly" a
   * Yellow means that it hasn't run a checksum test yet. 
   * Red means that it failed the checksum test.
 1. Physical location is below checksum
+  * **note**: physical location is relative to the *archivalPathMFCS* variable in the config.ini file. 
 
 # Downloading and Previewing
