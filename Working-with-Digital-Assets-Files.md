@@ -13,11 +13,12 @@ The files are inserted into queues because processing large files "on the fly" a
 # Files tab
 
 1) Each file for the record is displayed on the files tab. 
-2) The size of the file is displayed next to its name. 
+2) The size of the file is displayed below the file name. 
   * is "NAN" is displayed, it means the file is missing from the file system.
-3) The checksum, if available, is displayed under the file.
+3) The checksum, if available, is displayed under file size.
   * Green means everything is good
   * Yellow means that it hasn't run a checksum test yet. 
   * Red means that it failed the checksum test.
+4) Physical location is below checksum
 
 # Downloading and Previewing
