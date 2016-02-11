@@ -2,15 +2,15 @@ MFCS allows the administrators to insert certain file extensions as obsolete fil
 
 * Add a file extension:
 
-    * click on the Obsolete Files in Menu
-    * enter the obsolete file extension without period 
-    * click on the Insert
+    1. click on the Obsolete Files in Menu
+    1. enter the obsolete file extension without period 
+    1. click on the Insert
 
 * Edit a file extension:
 
-    * click on the Obsolete Files in Menu
-    * change the obsolete file extension without period 
-    * click on the Update
+    1. click on the Obsolete Files in Menu
+    1. change the obsolete file extension without period 
+    1. click on the Update
 
 * Delete a file extension:
 
