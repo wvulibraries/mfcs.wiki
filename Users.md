@@ -4,6 +4,7 @@ MFCS provides an easy-to-use interface to manage the users associated with the s
     * Username(text)
     * First Name(text)
     * Last Name(text)
+    * Email (Text, valid email address)
     * Student(boolean)
     * Status(list)
 
