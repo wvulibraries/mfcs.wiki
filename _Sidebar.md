@@ -27,3 +27,5 @@
 [[Statistics]]
 
 [[Exporting]]
+
+[[FAQs]]
