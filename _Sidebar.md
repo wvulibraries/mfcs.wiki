@@ -24,8 +24,6 @@
 
 [[Dashboard]]
 
-[[Statistics]]
-
 [[Exporting]]
 
 [[FAQs]]
