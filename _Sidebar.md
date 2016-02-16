@@ -9,11 +9,12 @@
 [[Installation]]
 
 ### Administration
-  * [[Users]]
+  * [[Export Date Management]]
+  * [[Metadata Schemas]]
   * [[Projects]]
   * [[Obsolete File Types]]
+  * [[Users]]
   * [[Watermarks]]
-  * [[Metadata Schemas]]
 
 ### Creating Forms
   * [[Form Permissions]]
