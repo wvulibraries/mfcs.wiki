@@ -1,0 +1,1 @@
+The Fixity page provides an audit trail of all the files that have failed a fixity test. These fails may, or may not, still be in need of repair. This is NOT a current list of files with issues. 
