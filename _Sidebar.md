@@ -24,7 +24,12 @@
 
 [[Entering Metadata]]  
 
-[[Dashboard]]
+### [[Dashboard]]
+  * [[Duplicates]]
+  * [[Fixity]]
+  * [[Obsolete]]
+  * [[Permissions]]
+  * [[Virus]]
 
 [[Exporting]]
 
