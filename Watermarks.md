@@ -1,4 +1,4 @@
-MFCS provides functionality to add watermarks to the objects. The watermark can be added/modified in the form field settings. Administrator can:
+MFCS provides functionality to add watermarks to the objects. For a watermark to be available to a form it first needs to be uploaded into MFCS. The uploaded watermark will be applied to the top of the image as specified in the form file upload transformation definitions. 
 
 * Add watermark images by providing:
     * Name(text)
