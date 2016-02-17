@@ -13,6 +13,7 @@
   * [[Metadata Schemas]]
   * [[Projects]]
   * [[Obsolete File Types]]
+  * [[Read Only Mode]]
   * [[Users]]
   * [[Watermarks]]
 
