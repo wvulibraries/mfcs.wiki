@@ -2,7 +2,7 @@ In MFCS Metadata standards are defined so that they can be applied to individual
 
 On the form "Standard Name" refers to what it is known as. "Abbreviated Name" refers to how the predicate is abbreviated. 
 
-Example: 
+Example:  
 Standard name: Encoded Archival Description  
 Abbreviated Name: EAD  
 
