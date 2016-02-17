@@ -1,7 +1,13 @@
-Metadata standards are rules enforced on the semantics of the data to have a common language for exchanging and exporting. Following are few metadata standards as such:
+In MFCS Metadata standards are defined so that they can be applied to individual fields on Object Forms. Multiple Metadata standards can be applied to a single field on a form. This allows for exporting in different schemas as needed. 
 
-* [EAD](https://www.loc.gov/ead/eadabout.html) 
-* [METS](http://www.loc.gov/standards/mets/)
+On the form "Standard Name" refers to what it is known as. "Abbreviated Name" refers to how the predicate is abbreviated. 
+
+Example: 
+Standard name: Encoded Archival Description  
+Abbreviated Name: EAD  
+
+Standard name: Dublin Core  
+Abbreviated Name: DC  
 
 ***
 
