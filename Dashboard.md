@@ -1,4 +1,4 @@
-Dashboard provides an overview of the MFCS to the system administrator and verified users. Following are various categories of information available:
+Dashboard provides an overview of the MFCS to the system administrator and verified users. The dashboard is extendable and can be customized. The following are the *default* categories of information available:
 
 **System Counts:** Lists the number of objects and forms in the system. Also informs the objects in the production vs objects in the development. 
 
