@@ -61,3 +61,4 @@
   * Virus found
   * missing archival file. 
 1. Find duplicate files based on checksums
+1. Read Only mode
