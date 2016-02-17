@@ -6,3 +6,4 @@
   * On all upgrades you should check that there are not any new settings in config.ini
 
 [[Schedules Tasks]]
+[[Command Line Scripts]]
