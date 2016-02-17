@@ -8,6 +8,7 @@
 
 Checksums will be applied to the file. They will be verified at the next run of the verification cron job.
 
+[[Object History]]  
 [[Listing Objects]]  
 [[Revision Control]]  
 [[Working with Obsolete Files]]  
