@@ -18,6 +18,7 @@
   * [[Watermarks]]
 
 ### Creating Forms
+  * [[Creating a Form]]
   * [[Form Permissions]]
   * [[Form Navigation]]
   * [[Form Projects]]
