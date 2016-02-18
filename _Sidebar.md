@@ -23,7 +23,8 @@
   * [[Form Navigation]]
   * [[Form Projects]]
 
-[[Entering Metadata]]  
+### Entering Metadata
+ * [[Entering Metadata]]  
  * [[WYSIWYG Editor]]
 
 ### [[Dashboard]]
