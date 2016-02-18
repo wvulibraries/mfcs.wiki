@@ -5,3 +5,5 @@ When viewing the revision page for an object the current version is presented on
 Differences between the two items will be highlighted. 
 
 If you wish to revert to the previous version of the object click on the "Revert" button on the lower right hand side of the screen. 
+
+Digital Assets are also placed in revision control. If you upload new digital files the old ones will not be replaced. All previous digital assets are still subject to fixity testing. Uploading the same file multiple times should be avoided. Note about [[Duplicates]] in revision control. 
