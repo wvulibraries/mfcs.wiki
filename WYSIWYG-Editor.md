@@ -2,7 +2,7 @@
 
 In general the editor will work the same as any online word editing system an understanding of what the WYSIWYG does will help you in editing your documents.  A WYSIWYG editor simply applies HTML or Markdown to text that you enter.  Things like bolding, italics, and spacing are common items that area effected by a WYSIWYG editor.  
 
-Example: Using the **bold** shows you a bold element, but actually is showing you HTML ```<strong> bold </strong```
+Example: Using the **bold** shows you a bold element, but actually is showing you HTML ```<strong> bold </strong>```
  
 
 ## Navigation
