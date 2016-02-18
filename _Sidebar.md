@@ -26,6 +26,7 @@
 ### Entering Metadata
  * [[Entering Metadata]]  
  * [[WYSIWYG Editor]]
+ * [[User Provided Checksums]]
 
 ### [[Dashboard]]
   * [[Duplicates]]
