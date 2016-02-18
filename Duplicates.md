@@ -1,1 +1,3 @@
 A list of duplicate files in the file system, organized by checksum value. Under each checksum is a list of the files by ObjectID (MFCS's unique object ID), and the form that they came from. A link is provided to each object from the ObjectID. 
+
+Because files are revision controlled, along with the metadata, if the same file was uploaded to the same object multiple times it will show up in the duplicate file list. If this happens the *Object ID* will be the **same for both files**. 
