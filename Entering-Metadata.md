@@ -5,6 +5,7 @@
 * [[Working with Obsolete Files]]  
 * [[Working with Digital Assets/Files]]
 * [[Object Viewing]]
+* [[Object Locking]]
 
 # Reprocessing
 
