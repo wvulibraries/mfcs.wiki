@@ -24,6 +24,7 @@
   * [[Form Projects]]
 
 [[Entering Metadata]]  
+ * [[WYSIWYG Editor]]
 
 ### [[Dashboard]]
   * [[Duplicates]]
