@@ -18,10 +18,12 @@ Example: Using the **bold** shows you a bold element, but actually is showing yo
 * Shift+Enter – adds a line break.
 * Backspace, Del – deletes a character.
 * Ctrl+Backspace, Ctrl+Del – deletes a word.
-* Undo and Redo
+
+## Undo and Redo
 * Ctrl+Z – performs the undo operation.
 * Ctrl+Y – performs the redo operation.
-* Cut, Copy and Paste
+
+## Cut, Copy and Paste
 * Ctrl+X, Shift+Del – cuts a text fragment to clipboard.
 * Ctrl+C – copies a text fragment to clipboard.
 * Ctrl+V, Shift+Insert – pastes a text fragment from clipboard.
