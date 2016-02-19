@@ -27,6 +27,7 @@
  * [[Entering Metadata]]  
  * [[WYSIWYG Editor]]
  * [[User Provided Checksums]]
+ * [[Subject Headings]]
 
 ### [[Dashboard]]
   * [[Duplicates]]
