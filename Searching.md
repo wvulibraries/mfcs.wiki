@@ -9,3 +9,5 @@
 # Returning to the search page
 
 The search page will remember the form you last selected, and display the results of the query in the results section. 
+
+To clear your search cache select "reset" in the upper right of the search interface. 
