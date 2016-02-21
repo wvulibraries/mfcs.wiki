@@ -6,6 +6,7 @@
 * [[Working with Digital Assets/Files]]
 * [[Object Viewing]]
 * [[Object Locking]]
+* [[Searching]]
 
 # Reprocessing
 
