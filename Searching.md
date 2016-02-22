@@ -10,19 +10,23 @@
 
 accepts quotes and wildcards in the search.
 
-1. Quoted string returns exact results
+
+Quoted string returns exact results
 ````
 "morgantown"
 ````
-1. Wild card at the end
+
+Wild card at the end
 ````
 morgan*
 ````
-1. Wild card at the beginning
+
+Wild card at the beginning
 ````
 *town
 ````
-1. Standard keyword will find the string anywhere
+
+Standard keyword will find the string anywhere
 ````
 morgantown
 `````
