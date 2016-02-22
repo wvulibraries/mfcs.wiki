@@ -6,6 +6,27 @@
 1. optionally select a date range
 1. click the search button
 
+## Query
+
+accepts quotes and wildcards in the search.
+
+1. Quoted string returns exact results
+````
+"morgantown"
+````
+1. Wild card at the end
+````
+morgan*
+````
+1. Wild card at the beginning
+````
+*town
+````
+1. Standard keyword will find the string anywhere
+````
+morgantown
+`````
+
 # Returning to the search page
 
 The search page will remember the form you last selected, and display the results of the query in the results section. 
