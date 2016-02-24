@@ -14,6 +14,7 @@
   * [[Projects]]
   * [[Obsolete File Types]]
   * [[Read Only Mode]]
+  * [[Reprocessing]]
   * [[Users]]
   * [[Watermarks]]
 
