@@ -23,3 +23,7 @@ This is identical to the List Objects view, except the first column of the table
 ## Shelf List
 
 This lists all of the Objects for a form. For large collections this may be slow do to the web browser having to render so many options. 
+
+# Switching between lists
+
+Once you are on the list page you can switch between the "List View", "Thumbnail List", and "Shelf List" using the blue icons in the upper right hand corner. 
