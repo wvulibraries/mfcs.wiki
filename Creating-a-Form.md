@@ -41,3 +41,9 @@ This breaks down to:
 * ":" : the next parameter
 * add= : in front of each field we will prepend the value of the field. This must be a form field value
 * delimiter= : the delimiter to be used when combine is used. 
+
+If we are combining fields we then need to "ignore" other fields that are combined. 
+
+````
+%%add=label|discard=true
+````
