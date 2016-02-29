@@ -47,3 +47,5 @@ If we are combining fields we then need to "ignore" other fields that are combin
 ````
 %%add=label|discard=true
 ````
+
+When combining fields, it is most efficient to use the first of the fields that will be combined. 
