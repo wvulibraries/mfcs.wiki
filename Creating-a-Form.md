@@ -29,10 +29,10 @@ If the predicate is defined and has two consecutive percent signs, additional in
 
 example
 ````
-Dublin Core | source%%combine=commaList,ofOther,formFields,toCombine:add=Label
+Dublin Core | source%%add=label|combine=collection_number,collection_name,boxlocation,folderlocation|delimiter="; "
 ````
 
-in the above example we selected the "Dublin Core" schema from the drop down. IN the text input field we entered: ````source%%combine=commaList,ofOther,formFields,toCombine:add=Label:delimiter=; ````
+in the above example we selected the "Dublin Core" schema from the drop down. IN the text input field we entered: ````source%%add=label|combine=collection_number,collection_name,boxlocation,folderlocation|delimiter="; "````
 
 This breaks down to:
 
