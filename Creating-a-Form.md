@@ -1,8 +1,8 @@
 [[Field Types]]  
 
-#Creating Fields#
+#Creating Fields
 
-## Field Name ##
+## Field Name
 
 The field name should be considered to be a "database field" and is used as form element names. 
 
@@ -13,17 +13,18 @@ The field name has a number of requirements and best practices.
 1. The field name should not contain special characters other than the underscore, "_"
   * It is preferable to use Camel case instead of any special characters
 
-## Field Label ##
+## Field Label 
 
 This is what is displayed as a label for the field on data entry. 
 
 Additionally, it may be added to exports if defined by the Metadata Schema. 
 
-## Metadata Schema ##
+## Metadata Schema
 
 Define the Schema and predicate for the field. 
 
-### WIP ### 
+### WIP
+
 If the predicate is defined and has two consecutive percent signs, additional information is expected. 
 
 example
@@ -35,8 +36,8 @@ in the above example we selected the "Dublin Core" schema from the drop down. IN
 
 This breaks down to:
 
-predicate: source
-combine= : combines multiple fields into 1. So, if you have multiple source fields and want it combined into a single source element in the DC XML, list all the source fields here. 
-":" : the next parameter
-add= : in front of each field we will prepend the value of the field. This must be a form field value
-delimiter= : the delimiter to be used when combine is used. 
+* predicate: source
+* combine= : combines multiple fields into 1. So, if you have multiple source fields and want it combined into a single source element in the DC XML, list all the source fields here. 
+* ":" : the next parameter
+* add= : in front of each field we will prepend the value of the field. This must be a form field value
+* delimiter= : the delimiter to be used when combine is used. 
