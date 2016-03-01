@@ -49,3 +49,5 @@ If we are combining fields we then need to "ignore" other fields that are combin
 ````
 
 When combining fields, it is most efficient to use the first of the fields that will be combined. 
+
+These are just the "standard" field modifiers. any fields will be parsed and passed back to the export scripts. Using custom fields will require custom export scripts. 
