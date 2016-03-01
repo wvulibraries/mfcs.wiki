@@ -39,7 +39,7 @@ This breaks down to:
 * predicate: source
 * combine= : combines multiple fields into 1. So, if you have multiple source fields and want it combined into a single source element in the DC XML, list all the source fields here. 
 * ":" : the next parameter
-* add= : in front of each field we will prepend the value of the field. This must be a form field value
+* prepend= : in front of each field we will prepend the value of the field. This must be a form field value
 * delimiter= : the delimiter to be used when combine is used. 
 
 If we are combining fields we then need to "ignore" other fields that are combined. 
@@ -49,5 +49,15 @@ If we are combining fields we then need to "ignore" other fields that are combin
 ````
 
 When combining fields, it is most efficient to use the first of the fields that will be combined. 
+
+All *standard* modifiers:
+
+* append
+* combine
+* delimiter
+* discard
+* prepend
+
+append and preprend understand "label", "class", "id", and "name" ... they will append or prepend the value in those fields in the form editor. 
 
 These are just the "standard" field modifiers. any fields will be parsed and passed back to the export scripts. Using custom fields will require custom export scripts. 
