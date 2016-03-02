@@ -37,7 +37,7 @@ in the above example we selected the "Dublin Core" schema from the drop down. IN
 This breaks down to:
 
 * predicate: source
-* combine= : combines multiple fields into 1. So, if you have multiple source fields and want it combined into a single source element in the DC XML, list all the source fields here. 
+* combine= : combines multiple fields into 1. So, if you have multiple source fields and want it combined into a single source element in the DC XML, list all the source fields here. In the default export scripts, combine must be all text-based inputs, not arrays (select or multiselect). 
 * ":" : the next parameter
 * prepend= : in front of each field we will prepend the value of the field. This must be a form field value
 * delimiter= : the delimiter to be used when combine is used. 
