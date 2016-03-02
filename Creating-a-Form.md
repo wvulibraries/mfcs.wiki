@@ -61,7 +61,7 @@ All *standard* modifiers:
 * append
 * combine
 * delimiter
-* discard
+* discard (by default, discard is ignored if nocombine is set in the query string)
 * prepend
 
 append and preprend understand "label", "class", "id", and "name" ... they will append or prepend the value in those fields in the form editor. 
