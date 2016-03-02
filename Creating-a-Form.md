@@ -2,6 +2,12 @@
 
 #Creating Fields
 
+## Standards
+
+### Release to Public
+
+While it is not required, we highly recommend a "Release to Public" field on all Object Forms. This should be a [[Dropdown Field Type]] with 2 local options, "Yes" and "No". The standard, and example, export scripts use this field to determine whether to include an object record in the export. The field name on this field should be "**publicRelease**". 
+
 ## Field Name
 
 The field name should be considered to be a "database field" and is used as form element names. 
