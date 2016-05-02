@@ -29,6 +29,7 @@
  * [[WYSIWYG Editor]]
  * [[User Provided Checksums]]
  * [[Subject Headings]]
+ * [[Batch Uploading]]
 
 ### [[Dashboard]]
   * [[Duplicates]]
