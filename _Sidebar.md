@@ -30,6 +30,7 @@
  * [[User Provided Checksums]]
  * [[Subject Headings]]
  * [[Batch Uploading]]
+ * [[Moving Objects]]
 
 ### [[Dashboard]]
   * [[Duplicates]]
