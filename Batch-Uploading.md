@@ -33,3 +33,14 @@ When uploading the files create a directory (preferably with no special characte
 
 
 # Metadata
+
+# Conflicting IDNOs
+
+If you are uploading to a form with System managed IDNOs, then the IDNOs will be entered consecutively in the system. Please note it is possible for someone else working on the form to enter an IDNO while the batch upload is processing and insert a record in your sequence. 
+
+If you are uploading to a form with a User managed IDNO field, you will be responsible for ensuring the integrity of IDNO numbers.
+
+1. If the IDNO field is left blank it will use the file name for the IDNO
+1. If there is a conflict with another IDNO it will append "_time()" to the end of the IDNO, where time() is a unix time stamp. 
+
+If MFCS had to modify your IDNO, it will provide it in a list after the batch upload as a link to the edit form. This will allow you to either edit it directly or make a note of it for later. 
