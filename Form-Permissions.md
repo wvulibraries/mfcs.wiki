@@ -1,6 +1,7 @@
 Administrators : Can do anything with a form  
 Editors : Can create, edit, and view Objects  
 Viewers : Can only View data. cannot edit or create. 
+Contacts: Users that should be contacted when events happen with the form. (failed fixity, etc ..)
 
 To change permissions for a form:
 
