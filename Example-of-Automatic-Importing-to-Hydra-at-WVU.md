@@ -21,6 +21,14 @@ mkdir -p /mnt/nfs-exports/mfcs-exports/"$HYDRA_PROJECT_NAME"/export
 
 # export script
 
+## example export script
+
+Hydra is system agnostic. As a result it is up to each institution to develop their own export scripts. MFCS ships with dublin core export scripts, but anything that does not use dublin core will need a custom script. An example export script for exporting the PEC collection to Hydra, using the auto-import scripts, is here:
+
+[PEC Exporting as Json](https://github.com/wvulibraries/mfcs-export-example/blob/master/Printed_Ephemera_Collection_-_Hydra_-_Auto_Importing/index.php)
+
+The above scrip exports the metadata as json. If additional examples (such as exporting to XML) are needed, please contact us. We have many export scripts that export to XML, tab delimited, and CSV. As well as examples of saving digital items in gzipped files for convenient downloading. 
+
 ## example control file
 
 The control file is a yaml file. When it is exported from MFCS the file name is a ```unix_time_stamp.yaml```. When it is moved to the inprocess directory, it is renamed to ```control_file.yaml```
