@@ -15,6 +15,7 @@ All exporting happens in the same basic fashion.
     1. create the same files as above, but leave them on the server, because of their size. THey would then be copied via sftp to another server.
     1. Export scripts that run ONLY from the command line. This is usually done on very large export sets, when apache will time out waiting for the dataset to complete.
     1. Export to a shared NFS share, where an export control file is created. Another server with cron processes listen for this file and import into hydra automatically.
+      * [[Example of Automatic Importing to Hydra at WVU]]  
 
 # Data Cleanup
 
