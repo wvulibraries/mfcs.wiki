@@ -1,7 +1,55 @@
-1. NFS share
-1. directory structure
-1. export script
-1. example control file
+# Storage
+
+In the MFCS config, the variable ```nfsexport``` allows you to define a shared export path. WVU does this with an NFS file share. Our hydra heads also mount this share, giving us shared storage between MFCS and our hydra head servers.
+
+## directory structure
+
+The directory structure for each hydra head is created with the [create-directory-structure.sh](https://github.com/wvulibraries/hydra-import-scripts/blob/master/src/utils/create-directory-structure.sh) script. It relies on the HYDRA_PROJECT_NAME variable to create structure. 
+
+WVU uses the consistent naming convention of ```/home/HYDRA_PROJECT_NAME.lib.wvu.edu/HYDRA_PROJECT_NAME``` as the rails path for each head. We also have each head in a separate container/server. This allows us to use an ENV variable to control where we find out shared resources.
+
+The shared resources are created as:
+```
+mkdir -p /mnt/nfs-exports/mfcs-exports/"$HYDRA_PROJECT_NAME"/control/
+mkdir -p /mnt/nfs-exports/mfcs-exports/"$HYDRA_PROJECT_NAME"/control/hydra/error
+mkdir -p /mnt/nfs-exports/mfcs-exports/"$HYDRA_PROJECT_NAME"/control/hydra/finished
+mkdir -p /mnt/nfs-exports/mfcs-exports/"$HYDRA_PROJECT_NAME"/control/hydra/in-progress
+mkdir -p /mnt/nfs-exports/mfcs-exports/"$HYDRA_PROJECT_NAME"/control/hydra/staged
+mkdir -p /mnt/nfs-exports/mfcs-exports/"$HYDRA_PROJECT_NAME"/export
+```
+
+# export script
+
+## example control file
+
+The control file is a yaml file. When it is exported from MFCS the file name is a ```unix_time_stamp.yaml```. When it is moved to the inprocess directory, it is renamed to ```control_file.yaml```
+
+```
+---
+  project_name: pec
+  time_stamp: 1479678699
+  # Export Type can be
+  # 1. update : metadata for all objects, but not all digital items
+  # 1. update_full : both metadata and digital items for all objects
+  # 1. full : Same as update_full, but we assume that there is no data loaded
+  #           This would be for an intial load
+  # 1. partial : metadata update for some items and/or some digital objects
+  export_type: update
+  digital_items_count: 22
+  record_count: 33
+  # a yaml collection to contact when the import does not succeed
+  contact_emails: 
+    - global_admin@mail.wvu.edu
+    - Jane.Doe@mail.wvu.edu
+```
+
+*project_name* : must match the HYDRA_PROJECT_NAME env variable defined on the server. 
+*time_stamp* : is the unix time when the exporting process occurred. We use this to make sure multiple exports get processed in the correct order. 
+*export_type* : information, for debugging. 
+*digital_items_count* : informations, for debugging. How many digital items were exported. This number is dependant on how the developer populated it in the export script. If there are multiple images per record, it could be a total count of all digital items OR it could be the count of records that have digital items.
+*record_count* : how many records were exported
+*contact_emails* : yaml list of emails that should be emailed when the import is complete, success or failure. the first one(s) are the global system administrators. After the global emails, it is the emails listed in the contacts section of the permissions on a form.
+
 1. example import script
 1. processing scripts
 1. crontab example
