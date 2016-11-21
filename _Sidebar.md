@@ -39,7 +39,7 @@
   * [[Permissions]]
   * [[Virus]]
 
-[[Exporting]]
+### [[Exporting]]
  * [[Example of Automatic Importing to Hydra at WVU]]
 
 [[FAQs]]
