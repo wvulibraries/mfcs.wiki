@@ -59,6 +59,24 @@ The control file is a yaml file. When it is exported from MFCS the file name is 
 *record_count* : how many records were exported
 *contact_emails* : yaml list of emails that should be emailed when the import is complete, success or failure. the first one(s) are the global system administrators. After the global emails, it is the emails listed in the contacts section of the permissions on a form.
 
-1. example import script
-1. processing scripts
-1. crontab example
+# Importing
+
+For automatic importing we run a series of scripts on head hydra head. 
+
+1. [check-for-jobs.rb](https://github.com/wvulibraries/hydra-import-scripts/blob/master/src/crons/check-for-jobs.rb)
+1. [process-jobs.rb](https://github.com/wvulibraries/hydra-import-scripts/blob/master/src/crons/process-jobs.rb)
+1. [import/import.rb](https://github.com/wvulibraries/hydra-example-import-scripts/blob/master/Printed_Ephemera_Collection/import.rb)
+
+Note: the above script is what we use to import PEC's json into Hydra 7. If needed, we have examples of importing XML into Hydra 7 as well. 
+
+# crontab
+
+To get the automatic bit, everything is run via cron. This is out crontab on the PEC server:
+
+```
+PATH=/usr/local/sbin:/usr/sbin:/usr/local/bin:/usr/bin
+
+*/1 * * * * ruby /opt/git_pull/hydra-import-scripts/src/crons/check-for-jobs.rb
+*/5 * * * * cd /home/pec.lib.wvu.edu/pec; ruby /opt/git_pull/hydra-import-scripts/src/crons/process-jobs.rb
+```
+It is important to set the PATH env variable. If the Path variable isn't set for cron, rails will fail to run properly when called from the process-jobs.rb script.
