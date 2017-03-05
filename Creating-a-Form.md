@@ -6,7 +6,7 @@
 
 ### Release to Public
 
-While it is not required, we highly recommend a "Release to Public" field on all Object Forms. This should be a [[Dropdown Field Type]] with 2 local options, "Yes" and "No". The standard, and example, export scripts use this field to determine whether to include an object record in the export. The field name on this field should be "**publicRelease**". 
+With MFCS 2.1 Public release is now handled on the Form Settings tab. To include the "Release to Public" drop down select the "Display Public Release" option. This will include a "Yes"/"No" drop down at the top of the form. If the default for this for should be "Yes", release the object to the public, select the check box "Public Release default "Yes". 
 
 ## Field Name
 
