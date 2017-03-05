@@ -23,6 +23,7 @@
   * [[Form Permissions]]
   * [[Form Navigation]]
   * [[Form Projects]]
+  * [[OAI Setup]]
 
 ### Entering Metadata
  * [[Entering Metadata]]  
