@@ -10,15 +10,15 @@ General Steps
 2. Create any supporting metadata forms in MFCS, be sure they are properly linked to the Object form. 
 1. Back up the MFCS database before beginning
 3. Importing scripts should
-  * be set to run from the command line only. 
-  * be run from inside the MFCS directory
-  * Log any errors. 
-  * Be run with MFCS in read only mode
-  * removed when exporting is finished
+  1. be set to run from the command line only. 
+  1. be run from inside the MFCS directory
+  1. Log any errors. 
+  1. Be run with MFCS in read only mode
+  1. removed when exporting is finished
 1. Import scripts will 
-  * read the data from a location
-  * create subject headings
-  * create objects
-  * copy original digital material to the MFCS archival location
+  1. read the data from a location
+  1. create subject headings
+  1. create objects
+  1. copy original digital material to the MFCS archival location
 
  
