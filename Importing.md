@@ -21,4 +21,8 @@ General Steps
     * create objects
     * copy original digital material to the MFCS archival location
 
+**NOTE:** The exact process will vary for each collection that is added to the system. 
+
+## MFCS methods utilized
+
  
