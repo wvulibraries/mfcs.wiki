@@ -25,4 +25,21 @@ General Steps
 
 ## MFCS methods utilized
 
- 
+Remembering that there are 2 types of Objects in MFCS: `Objects` and `Metadata Objects`, and that Metadata Objects are used for subject headings, we add both types of objects using the `objects::add()` method. 
+
+The `objects::add()` method only needs to take two parameters to create an object, the `formId` and the `submissionArray`.
+
+The formID is the MFCS identifier for the form. It appears in the query string when viewing the form.
+
+The submissionArray is an associative array where each key=>value pair is a field in the form. `key` is the **Field Name** on the field, and value is what will be saved for that field in the record. 
+
+Example usage:
+
+```php
+$form_id = 1;
+$submission_array = array();
+$submission_array['title'] = "My Title";
+if (objects::add($form_id, $submission_array) === false) {
+  // alert/monitoring here
+}
+```
