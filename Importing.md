@@ -43,3 +43,37 @@ if (objects::add($form_id, $submission_array) === false) {
   // alert/monitoring here
 }
 ```
+
+This will add a new object to form `1` with the only information being the Field `title` => "My Title" ... this could be an example of a simple subject heading. 
+
+An example of a subject heading that uses linked data may be:
+
+```php
+$form_id = 1;
+$submission_array = array();
+$submission_array['title'] = "My Title";
+$submission_array['LinkedDataDomain'] = 234; // this is an ID number to the linked domain table
+$submission_array['LinkedDataUri'] = "/some/uri:1234";
+if (objects::add($form_id, $submission_array) === false) {
+  // alert/monitoring here
+}
+```
+
+## Importing Subject Headings
+
+When importing subject headings we need to make sure we don't enter duplicates. If the subject heads for an import will be going into Metadata forms that are exclusive to this Object Form the process becomes simpler. All subject heads can be loaded into an associative array:
+
+```php
+$subject_headings = array();
+
+foreach($heading_from_old_system as $heading=>$heading_metadata) {
+  $subject_headings[$heading] => array('linkedDataDomain' => $heading_metadata['linked_data_domain'], 
+                                       'linkedDataUri' => $heading_metadata['linked_data_uri']);
+} 
+```
+
+You will need to do something similar to that for each type of subject heading (creator personal name, topical subject, etc ...)
+
+If the subject headings will be merged into exiting metadata form's, you first need to get all the objects for a form, then compare and merge from the old system. If you didn't normalize your data in the old system you need to take special care to correct common spelling, capitilization, and punctuation errors. Also, be sure to trim white space. 
+
+To get all the objects for a Metadata form from MFCS use `objects::getAllObjectsForForm($formID)`; This will return an array of objects.
