@@ -77,3 +77,22 @@ You will need to do something similar to that for each type of subject heading (
 If the subject headings will be merged into exiting metadata form's, you first need to get all the objects for a form, then compare and merge from the old system. If you didn't normalize your data in the old system you need to take special care to correct common spelling, capitilization, and punctuation errors. Also, be sure to trim white space. 
 
 To get all the objects for a Metadata form from MFCS use `objects::getAllObjectsForForm($formID)`; This will return an array of objects.
+
+## String conversions
+
+Any string conversations and data manipulation should be done in the migration scripts.
+
+Example:
+
+```php
+function convertString($string) {
+  $string = preg_replace('/%Oitalic%/',   '<em>',      $string);
+  $string = preg_replace('/%Citalic%/',   '</em>',     $string);
+  $string = preg_replace('/%Obold%/',     '<strong>',  $string);
+  $string = preg_replace('/%Cbold%/',     '</strong>', $string);
+  $string = preg_replace('/%underline%/', '<u>',       $string);
+  $string = preg_replace('/%underline%/', '</u>',      $string);
+  $string = preg_replace('/%link url="(.+?)"%(.+?)%\/link%/', '<a href="$1"><u>$2</u></a>', $string);
+  return $string;
+}
+```
