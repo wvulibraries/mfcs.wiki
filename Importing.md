@@ -96,3 +96,25 @@ function convertString($string) {
   return $string;
 }
 ```
+
+## Loading data
+
+If loading directly from a database, use this strategy for connecting to multiple databases with EngineApi 3.x:
+
+```php
+$engine->dbConnect("server","database.server.com"); // be sure that remote permissions are set properly
+$engine->dbConnect("username","database-user");
+$engine->dbConnect("password",'DatabasePassword');
+$remoteDB = $engine->dbConnect("database","DatabaseName",FALSE);
+ 
+// Reset the values for the local database
+$engine->openDB = NULL;
+$engine->dbConnect("server","localhost");
+$engine->dbConnect("username","MFCS-DB-Username");
+$engine->dbConnect("password",'MFCS-DB-Password');
+$engine->dbConnect("database","mfcs",TRUE);
+
+// You can now use $remoteDB as a normal database object, like $openDB, throughout the script
+$remoteDB->escape();
+$remoteDB->query();
+```
